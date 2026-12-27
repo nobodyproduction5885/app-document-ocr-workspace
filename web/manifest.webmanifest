@@ -1,0 +1,10 @@
+{
+  "name": "Folio OCR Workspace",
+  "short_name": "Folio OCR",
+  "description": "Local-first multilingual OCR and document reconstruction workspace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11140f",
+  "theme_color": "#11140f",
+  "icons": [{ "src": "/assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

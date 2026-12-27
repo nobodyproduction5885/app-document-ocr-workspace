@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="Local-first multilingual OCR and document reconstruction workspace.">
+  <meta name="theme-color" content="#11140f">
+  <title>Folio OCR Workspace</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=folio-shell-v5">
+  <script src="/theme-init.js"></script>
+</head>
+<body>
+  <div id="app" class="app-loading">
+    <div class="boot-mark" aria-label="Loading Folio OCR Workspace">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 10h27c7 0 13 6 13 13v31H25c-7 0-13-6-13-13V10Z"/><path d="M25 18h18M25 27h18M25 36h12"/></svg>
+      <span>Opening workspace…</span>
+    </div>
+  </div>
+  <div id="dialog-root"></div>
+  <div id="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <noscript>This application requires JavaScript.</noscript>
+  <script type="module" src="/app.js?v=folio-shell-v5"></script>
+</body>
+</html>

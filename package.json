@@ -1,0 +1,21 @@
+{
+  "name": "app-document-ocr-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first multilingual OCR and layout reconstruction workspace for historical documents.",
+  "scripts": {
+    "start": "python server.py",
+    "test": "node --test tests/*.test.js && python -m unittest discover -s tests -p 'test_*.py'",
+    "test:js": "node --test tests/*.test.js",
+    "test:py": "python -m unittest discover -s tests -p 'test_*.py'",
+    "check": "python tools/check.py",
+    "eval:ocr": "node tools/ocr_eval.mjs",
+    "accept:multi-ocr": "node tests/multi-engine-browser-acceptance.js"
+  },
+  "engines": {
+    "node": ">=20",
+    "python": ">=3.10"
+  },
+  "license": "MIT"
+}

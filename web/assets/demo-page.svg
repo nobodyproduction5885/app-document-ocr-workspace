@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1650" viewBox="0 0 1200 1650">
+  <defs><filter id="paper"><feTurbulence baseFrequency=".7" numOctaves="2" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncA type="table" tableValues="0 .035"/></feComponentTransfer></filter></defs>
+  <rect width="1200" height="1650" fill="#eee6cc"/>
+  <rect width="1200" height="1650" filter="url(#paper)" opacity=".65"/>
+  <rect x="82" y="62" width="1036" height="1526" fill="none" stroke="#7b6c51" stroke-width="2"/>
+  <text x="600" y="135" text-anchor="middle" font-family="Georgia,serif" font-size="28" letter-spacing="7" fill="#493f31">THE BOTANICAL CABINET</text>
+  <text x="600" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="72" font-weight="700" fill="#2e2a24">FLORA TEXANA</text>
+  <text x="600" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-style="italic" fill="#493f31">or, Notes on the Plants of the Southern Prairies</text>
+  <line x1="280" y1="363" x2="920" y2="363" stroke="#7b6c51"/>
+  <text x="600" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="36" font-weight="700" fill="#302b23">CHAPTER IV.</text>
+  <text x="600" y="486" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-variant="small-caps" fill="#302b23">The Native Ferns and Their Allies</text>
+  <g font-family="Georgia,serif" font-size="27" fill="#3e382d">
+    <text x="145" y="575">The traveller who enters the shaded bottoms of the Trinity</text>
+    <text x="145" y="615">will observe several delicate species, their fronds unfolding</text>
+    <text x="145" y="655">among the limestone and fallen timber. The older authors place</text>
+    <text x="145" y="695">these plants under the name <tspan font-style="italic">Filices</tspan>, while the modern</text>
+    <text x="145" y="735">arrangement distinguishes the families with greater precision.</text>
+  </g>
+  <text x="145" y="825" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#302b23">Family POLYPODIACEÆ.</text>
+  <g font-family="Georgia,serif" font-size="26" fill="#3e382d">
+    <text x="165" y="890">1. <tspan font-style="italic">Polypodium polypodioides.</tspan> — Frondes coriaceæ, pinnatifidæ;</text>
+    <text x="195" y="930">sori rotundi. On live-oaks and shaded sandstone.</text>
+    <text x="165" y="990">2. <tspan font-style="italic">Adiantum capillus-veneris.</tspan> — Stipes nitidi; pinnulæ</text>
+    <text x="195" y="1030">cuneatæ. Found near springs and calcareous seeps.</text>
+  </g>
+  <g transform="translate(600 1240)">
+    <path d="M0 180C-18 100-16 28 5-130" fill="none" stroke="#514a37" stroke-width="5"/>
+    <path d="M0 120C-85 76-132 12-146-72M0 76C78 38 126-22 145-98M0 20C-60-16-93-60-106-118M0-26C55-53 81-87 91-134" fill="none" stroke="#514a37" stroke-width="4"/>
+    <g fill="#7b8464" stroke="#514a37" stroke-width="2">
+      <ellipse cx="-104" cy="8" rx="46" ry="17" transform="rotate(28 -104 8)"/><ellipse cx="-132" cy="-56" rx="40" ry="15" transform="rotate(47 -132 -56)"/>
+      <ellipse cx="100" cy="24" rx="47" ry="17" transform="rotate(-30 100 24)"/><ellipse cx="136" cy="-78" rx="38" ry="14" transform="rotate(-48 136 -78)"/>
+      <ellipse cx="-70" cy="-44" rx="37" ry="14" transform="rotate(36 -70 -44)"/><ellipse cx="-98" cy="-102" rx="31" ry="12" transform="rotate(49 -98 -102)"/>
+      <ellipse cx="62" cy="-64" rx="35" ry="13" transform="rotate(-38 62 -64)"/><ellipse cx="87" cy="-122" rx="27" ry="10" transform="rotate(-52 87 -122)"/>
+    </g>
+  </g>
+  <text x="600" y="1515" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#493f31">Plate XII. — A fern observed near a limestone spring.</text>
+  <text x="600" y="1570" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#493f31">37</text>
+</svg>

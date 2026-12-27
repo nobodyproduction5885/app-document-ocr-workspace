@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "configuration": {
+    "unicodeNormalization": "NFC",
+    "metrics": [
+      "CER",
+      "WER"
+    ],
+    "note": "Fixture expectations are deterministic measurements only; they do not tune production consensus weights."
+  },
+  "fixtures": [
+    {
+      "id": "clean-modern-print",
+      "category": "clean-modern",
+      "groundTruth": "The herbarium contains twelve specimens.",
+      "hypotheses": {
+        "tesseract-browser": "The herbarium contains twelve specimens.",
+        "tesseract-native": "The herbarium contains twelve specimens.",
+        "kraken-local": "The herbarium contains twelve specimens."
+      }
+    },
+    {
+      "id": "historical-latin-print",
+      "category": "historical-latin",
+      "groundTruth": "Lilium candidum foliis lanceolatis.",
+      "hypotheses": {
+        "tesseract-browser": "Lilium candidum foliis lanceolatis.",
+        "tesseract-native": "Lilium candidum foliis lanceolatis.",
+        "kraken-local": "Lilium candidum foliis lanceolatis."
+      }
+    },
+    {
+      "id": "mixed-english-latin",
+      "category": "mixed-english-latin",
+      "groundTruth": "Known locally as cedar; Juniperus ashei occurs on limestone.",
+      "hypotheses": {
+        "tesseract-browser": "Known locally as cedar; Juniperus ashei occurs on limestone.",
+        "tesseract-native": "Known locally as cedar; Juniperus ashei occurs on limestone.",
+        "kraken-local": "Known locally as cedar; Juniperus ashei occurs on limestone."
+      }
+    },
+    {
+      "id": "two-column-reading-order",
+      "category": "multi-column",
+      "groundTruth": "Column one line one.\nColumn one line two.\nColumn two line one.\nColumn two line two.",
+      "hypotheses": {
+        "tesseract-browser": "Column one line one.\nColumn two line one.\nColumn one line two.\nColumn two line two.",
+        "tesseract-native": "Column one line one.\nColumn one line two.\nColumn two line one.\nColumn two line two.",
+        "kraken-local": "Column one line one.\nColumn one line two.\nColumn two line one.\nColumn two line two."
+      }
+    },
+    {
+      "id": "caption-and-page-number",
+      "category": "caption-page-number",
+      "groundTruth": "PLATE XII\nFig. 4. Flower and fruit of the species.\n127",
+      "hypotheses": {
+        "tesseract-browser": "PLATE XII\nFig. 4. Flower and fruit of the species.\n127",
+        "tesseract-native": "PLATE XII\nFig. 4. Flower and fruit of the species.\n127",
+        "kraken-local": "PLATE XII\nFig. 4. Flower and fruit of the species.\n127"
+      }
+    },
+    {
+      "id": "degraded-diacritics",
+      "category": "degraded-scan",
+      "groundTruth": "Étude de la végétation — façade méridionale.",
+      "hypotheses": {
+        "tesseract-browser": "Etude de la vegetation - facade meridionale.",
+        "tesseract-native": "Étude de la végétation — façade méridionale.",
+        "kraken-local": "Étude de la végétation — façade méridionale."
+      }
+    }
+  ]
+}
