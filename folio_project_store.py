@@ -237,9 +237,11 @@ class FilesystemProjectStore:
         if any(_is_link(part) for part in [destination, *destination.parents]):
             raise ProjectFormatError("Project write may not traverse symbolic links.")
         destination.parent.mkdir(parents=True, exist_ok=True)
-        temp = destination.with_name(f".{destination.name}.{uuid.uuid4().hex}.tmp")
+        # Keep staging names short even when the destination is a content hash.
+        temp = destination.with_name(f".{uuid.uuid4().hex}.tmp")
+        handle = temp.open("xb")  # Only clean up a file we created.
         try:
-            with temp.open("xb") as handle:
+            with handle:
                 handle.write(payload)
                 handle.flush()
                 os.fsync(handle.fileno())
