@@ -1,16 +1,22 @@
 # Document OCR Workspace
 
-**Application** · Source under review
+Check a transcription against the original page, one region at a time. The workspace keeps the scan, reading order and editable text side by side.
 
-Review scanned pages and OCR output with browser-based and optional native recognition tools.
+**Nobody Production** · Travis William Jones · Application under review
 
-[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Notices](THIRD-PARTY-NOTICES.md)
+[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Notices](THIRD-PARTY-NOTICES.md) · [License](LICENSE)
 
-## Try a small example
+![Folioâ€™s botanical sample with numbered page regions and matching transcription fields](docs/portfolio/preview.png)
 
-Start with [`web/core/runtime.js`](web/core/runtime.js).
+*The bundled Flora Texana demo includes a prepared transcription and sample confidence scores. These scores illustrate the review process.*
 
-Inspect the pinned runtime URLs first. Compare a synthetic scan with its known text. Browser downloads, native OCR and requests to external libraries have separate data paths.
+## Review a page in the built-in demo
+
+1. Run `python server.py` from the repository root and open the local workspace. Choose **Open structured demo**.
+2. On **Page 37**, select region **2**. Compare the title on the page with **FLORA TEXANA** in the Document panel.
+3. Switch to **Page 38** and compare the region count and confidence. Decide which page needs closer review before export.
+
+Inspect the [sample page](web/assets/demo-page.svg) and [runtime loader](web/core/runtime.js) before testing recognition on a new document.
 
 ## Scope and data
 
